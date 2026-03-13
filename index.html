@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pitch Hub | Přehled webových pitchů</title>
+    <meta
+      name="description"
+      content="Rozcestník live pitch webů, aplikací a dashboardů. Přehled stavu, typu projektu, technologie a odkazy na live verze."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Pitch Hub</p>
+          <h1>Všechny live pitch weby na jednom místě.</h1>
+          <p class="hero-text">
+            Přehled toho, co už běží, co je zaslané klientovi, co je statický web, co aplikace a co je připravené
+            na další iteraci. Hub je koncipovaný jako dashboard pro rychlé rozhodování, ne jako obyčejný seznam odkazů.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-solid" href="#projects">Otevřít přehled</a>
+            <a class="button button-ghost" href="https://github.com/zaviscuchna" target="_blank" rel="noreferrer">
+              GitHub profil
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <p class="panel-label">Rychlý souhrn</p>
+          <div class="stats-grid" id="stats-grid"></div>
+        </aside>
+      </header>
+
+      <main id="projects">
+        <section class="filters-section">
+          <div>
+            <p class="eyebrow">Filtry</p>
+            <h2>Projekty podle stavu a typu.</h2>
+          </div>
+          <div class="filter-row" id="filter-row"></div>
+        </section>
+
+        <section class="projects-grid" id="projects-grid"></section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
