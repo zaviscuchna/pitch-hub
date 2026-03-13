@@ -3,6 +3,7 @@ const projects = [
     name: "Agnes Cafe JH",
     summary:
       "Statický prezentační web kavárny s live GitHub Pages verzí. Použitý jako první pitch a klientská nabídka.",
+    artwork: "agnes",
     kind: "Web",
     architecture: "Statický",
     product: "Pitch / landing page",
@@ -16,6 +17,7 @@ const projects = [
     name: "Penzion Bělidlo",
     summary:
       "Samostatný redesign koncept penzionu postavený na veřejném obsahu původního webu. Oddělený repo i Pages link.",
+    artwork: "belidlo",
     kind: "Web",
     architecture: "Statický",
     product: "Redesign koncept",
@@ -146,6 +148,7 @@ const renderProjects = () => {
               <strong>${escapeHtml(project.commercialStatus)}</strong>
             </article>
           </div>
+          <div class="project-art art-${escapeHtml(project.artwork)}"><span></span></div>
           <div class="link-row">
             <a class="project-link primary" href="${project.liveUrl}" target="_blank" rel="noreferrer">Live web</a>
             <a class="project-link" href="${project.repoUrl}" target="_blank" rel="noreferrer">GitHub repo</a>

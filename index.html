@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pitch Hub | Přehled webových pitchů</title>
+    <title>Pitch Hub | Kurátorovaný přehled pitch webů</title>
     <meta
       name="description"
-      content="Rozcestník live pitch webů, aplikací a dashboardů. Přehled stavu, typu projektu, technologie a odkazy na live verze."
+      content="Kurátorovaný rozcestník live pitch webů, aplikací a dashboardů. Přehled typu projektu, stavu a obchodního kontextu."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,31 +20,44 @@
     <div class="page-shell">
       <header class="hero">
         <div class="hero-copy">
-          <p class="eyebrow">Pitch Hub</p>
-          <h1>Všechny live pitch weby na jednom místě.</h1>
+          <p class="eyebrow">Pitch Hub / Collection 01</p>
+          <h1>Webové pitche jako vlastní digitální expozice.</h1>
           <p class="hero-text">
-            Přehled toho, co už běží, co je zaslané klientovi, co je statický web, co aplikace a co je připravené
-            na další iteraci. Hub je koncipovaný jako dashboard pro rychlé rozhodování, ne jako obyčejný seznam odkazů.
+            Místo obyčejného rozcestníku vzniká galerijně pojatý přehled projektů. Každý web je vedený jako samostatný
+            artefakt: s vlastním stavem, typem, obchodním kontextem a přímým vstupem do live verze.
           </p>
           <div class="hero-actions">
-            <a class="button button-solid" href="#projects">Otevřít přehled</a>
+            <a class="button button-solid" href="#projects">Vstoupit do kolekce</a>
             <a class="button button-ghost" href="https://github.com/zaviscuchna" target="_blank" rel="noreferrer">
-              GitHub profil
+              Otevřít GitHub
             </a>
           </div>
         </div>
 
-        <aside class="hero-panel">
-          <p class="panel-label">Rychlý souhrn</p>
-          <div class="stats-grid" id="stats-grid"></div>
+        <aside class="hero-stage" aria-hidden="true">
+          <div class="stage-art stage-art-a"></div>
+          <div class="stage-art stage-art-b"></div>
+          <div class="stage-art stage-art-c"></div>
+          <div class="stage-caption">
+            <span>Digital collection</span>
+            <strong>Static sites, pitches, redesigns, applications</strong>
+          </div>
         </aside>
       </header>
+
+      <section class="overview">
+        <div class="overview-copy">
+          <p class="eyebrow">Přehled</p>
+          <h2>Každý projekt má médium, stav i vlastní roli v obchodním procesu.</h2>
+        </div>
+        <div class="stats-grid" id="stats-grid"></div>
+      </section>
 
       <main id="projects">
         <section class="filters-section">
           <div>
-            <p class="eyebrow">Filtry</p>
-            <h2>Projekty podle stavu a typu.</h2>
+            <p class="eyebrow">Filtrace</p>
+            <h2>Vyber si jen to, co právě potřebuješ vidět.</h2>
           </div>
           <div class="filter-row" id="filter-row"></div>
         </section>
